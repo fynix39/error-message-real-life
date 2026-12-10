@@ -1,0 +1,1 @@
+{"description":"Writes one funny error message for an everyday human problem.","name":"error-message-real-life","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
